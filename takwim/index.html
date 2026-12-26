@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#171310" />
+    <link rel="icon" href="./favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <title>Takwim Sheikh Ahmad · Hijriah ↔ Masihi</title>
+    <script>
+    // Diagnostik sandbox: rakam ralat & papar selepas 4s jika app tak siap
+    window.__thDiag = []
+    window.addEventListener('error', function(e){ window.__thDiag.push('ERR: ' + (e.message || e.type)) })
+    window.addEventListener('unhandledrejection', function(e){ window.__thDiag.push('REJ: ' + ((e.reason && e.reason.message) || e.reason)) })
+    setTimeout(function(){
+      try {
+        if (!window.__takwimReady) {
+          var d = document.createElement('div')
+          d.style.cssText = 'margin:12px;padding:10px;border:1px solid #7f1d1d;background:#450a0a;color:#fecaca;font:12px monospace;border-radius:8px;white-space:pre-wrap'
+          d.textContent = '⚠️ App tak siap selepas 4s. Diagnostik:\n' + (window.__thDiag.join('\n') || '(tiada ralat JS — kemungkinan modul tersumbat; cuba tutup preview & buka semula)')
+          var a = document.getElementById('app'); (a || document.body).appendChild(d)
+        }
+      } catch (_) {}
+    }, 4000)
+  </script>
+  <script type="module" crossorigin src="./assets/index-Cp5zda3m.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BFt557MG.css">
+<link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
