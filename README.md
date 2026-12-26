@@ -20,6 +20,8 @@ Jika data lama tidak muncul, jangan padam app atau data. Gunakan **Import Manual
 
 1.URL PWA yang sedia ada ialah:
 `https://fr33d0m3.github.io/Takwim-Sheikh-Ahmad/takwim/`
+
 2.Buka link halaman ini di Safari
+
 3.Butang Share (↑ kotak) → Add to Home Screen
 
