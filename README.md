@@ -18,9 +18,8 @@ Jika data lama tidak muncul, jangan padam app atau data. Gunakan **Import Manual
 
 ## iOS / PWA
 
-APK Android tidak boleh dipasang pada iOS dan tiada IPA disertakan. Deploy semula kandungan `takwim-hilal-dist.zip` ke hosting PWA yang sama, kemudian buka PWA dalam Safari dan pilih **Share → Add to Home Screen**.
-
-URL PWA yang sedia ada ialah:
+1.URL PWA yang sedia ada ialah:
 `https://fr33d0m3.github.io/Takwim-Sheikh-Ahmad/takwim/`
+2.Buka link halaman ini di Safari
+3.Butang Share (↑ kotak) → Add to Home Screen
 
-Kemas kini PWA dan ujian fizikal RC4 adalah semakan berasingan.
