@@ -82,5 +82,7 @@ design/      ikon induk
 MIT — lihat 
 LICENSE
 . Kredit: enjin astronomi © Don Cross (MIT);
-data takwim © buku Raja Haron Bin Raja Mohammad Salleh (dipetik dengan izin untuk kegunaan dakwah/pendidikan).
+data 
+
+rujukan takwim © buku Raja Haron Bin Raja Mohammad Salleh
 
