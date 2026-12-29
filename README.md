@@ -5,7 +5,6 @@ Penukar tarikh Hijriah ↔ Masihi dengan visual fasa bulan astronomi sebenar, ka
 penuh, kiraan hilal MABIMS/Odeh, dan nota harian — semuanya dalam telefon anda, tanpa rangkaian,
 tanpa backend, tanpa API key. Data dalam IndexedDB telefon (privasi penuh).
 
-teknologiofflinelesen
 
 🔗 Rujukan & kredibiliti projek
 Kod sumber: Takwim-Sheikh-Ahmad — open-source, lesen MIT.
