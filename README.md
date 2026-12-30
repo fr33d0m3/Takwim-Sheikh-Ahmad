@@ -70,10 +70,10 @@ node alat-bina/inline.cjs   # → takwim-hilal-app.html
 🗂 Struktur
 
 src/lib/     astronomy.ts (vendored) · hijri-convert.js · moon.js · moon-svg.js
-             dataStore.js (IndexedDB VER5: months+notes) · ocr.js · logo.js
+             dataStore.js (IndexedDB VER5: months+notes) · logo.js
 src/components/  CalendarGrid · MoonPhaseIcon · MoonDetail · DateConverter
                  SemakHilal · NotaHari · ImportManual
-alat-bina/   pipeline fail-tunggal + eksperimen OCR buku
+alat-bina/   pipeline fail-tunggal 
 public/      ikon PWA (ukiran oldskool) + favicon
 design/      ikon induk
 
